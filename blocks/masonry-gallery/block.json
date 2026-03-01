@@ -1,0 +1,24 @@
+{
+  "$schema": "https://schemas.wp.org/trunk/block.json",
+  "apiVersion": 3,
+  "name": "ravenpine/masonry-gallery",
+  "title": "Masonry Gallery",
+  "category": "ravenpine",
+  "icon": "format-gallery",
+  "description": "Shows uploaded gallery photos as a masonry grid with lightbox.",
+  "keywords": ["gallery", "masonry", "photos"],
+  "supports": {
+    "align": ["wide", "full"],
+    "html": false,
+    "anchor": true,
+    "color": {
+      "background": true
+    },
+    "background": {
+      "backgroundImage": true,
+      "backgroundSize": true
+    }
+  },
+  "textdomain": "ravenpine",
+  "render": "file:./render.php"
+}

@@ -1,0 +1,34 @@
+.rpx-alpha-color-control {
+  margin-top: 6px;
+}
+
+.rpx-alpha-color-row {
+  display: flex;
+  gap: 8px;
+  align-items: center;
+  margin-top: 8px;
+}
+
+.rpx-alpha-color-hex {
+  width: 46px;
+  min-width: 46px;
+  height: 34px;
+  border: 1px solid #c3c4c7;
+  border-radius: 3px;
+  padding: 2px;
+  background: #fff;
+}
+
+.rpx-alpha-color-alpha {
+  flex: 1;
+}
+
+.rpx-alpha-color-alpha-output {
+  width: 46px;
+  text-align: right;
+  font-size: 12px;
+}
+
+.rpx-alpha-transparent {
+  line-height: 2.2;
+}

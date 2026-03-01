@@ -1,0 +1,64 @@
+.rpx-admin-image-picker .rpx-media-url {
+  max-width: 680px;
+}
+
+.rpx-admin-image-picker .rpx-media-actions {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin: 8px 0 0;
+}
+
+.rpx-admin-image-picker .rpx-media-preview {
+  margin-top: 12px;
+  max-width: 320px;
+}
+
+.rpx-admin-image-picker .rpx-media-preview img {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: 12px;
+  border: 1px solid #dcdcde;
+}
+
+.rpx-admin-image-picker .is-hidden {
+  display: none !important;
+}
+
+.rpx-popup-settings {
+  display: grid;
+  gap: 12px;
+}
+
+.rpx-popup-settings-grid {
+  display: grid;
+  gap: 14px;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  max-width: 760px;
+}
+
+.rpx-editor-theme-toggle {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin: 8px 0 10px;
+}
+
+.rpx-editor-theme-toggle .description {
+  margin: 0;
+}
+
+#wp-ravenpine_additional_info-wrap.rpx-editor-dark-mode .wp-editor-area {
+  background: #111827;
+  color: #f8fafc;
+}
+
+#wp-ravenpine_additional_info-wrap.rpx-editor-dark-mode .quicktags-toolbar {
+  background: #1f2937;
+  border-color: #374151;
+}
+
+#wp-ravenpine_additional_info-wrap.rpx-editor-dark-mode .mce-tinymce {
+  border-color: #374151;
+}

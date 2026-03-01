@@ -1,0 +1,15 @@
+{
+  "$schema": "https://schemas.wp.org/trunk/block.json",
+  "apiVersion": 3,
+  "name": "ravenpine/footer-brand",
+  "title": "Footer Brand",
+  "category": "ravenpine",
+  "icon": "format-image",
+  "description": "Displays footer logo from Customizer, falling back to main logo.",
+  "keywords": ["footer", "logo", "brand"],
+  "supports": {
+    "html": false
+  },
+  "textdomain": "ravenpine",
+  "render": "file:./render.php"
+}

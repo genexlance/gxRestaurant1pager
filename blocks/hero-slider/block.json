@@ -1,0 +1,24 @@
+{
+  "$schema": "https://schemas.wp.org/trunk/block.json",
+  "apiVersion": 3,
+  "name": "ravenpine/hero-slider",
+  "title": "Hero Slider",
+  "category": "ravenpine",
+  "icon": "images-alt2",
+  "description": "Top image slider with a two-column logo and write-up overlay.",
+  "keywords": ["restaurant", "hero", "slider"],
+  "supports": {
+    "align": ["full", "wide"],
+    "html": false,
+    "anchor": true,
+    "color": {
+      "background": true
+    },
+    "background": {
+      "backgroundImage": true,
+      "backgroundSize": true
+    }
+  },
+  "textdomain": "ravenpine",
+  "render": "file:./render.php"
+}

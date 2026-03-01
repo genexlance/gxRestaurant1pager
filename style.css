@@ -1,0 +1,17 @@
+/*
+Theme Name: Genex Restaurant Theme
+Theme URI: https://www.genexmarketing.com
+Author: Genex Marketing Agency
+Author URI: https://www.genexmarketing.com
+Description: A one-page restaurant block theme with native block sections for hero slider, menu buttons, and location details.
+Requires at least: 6.5
+Tested up to: 6.6
+Requires PHP: 8.0
+Version: 1.1.1.2
+License: GNU General Public License v2 or later
+License URI: https://www.gnu.org/licenses/gpl-2.0.html
+Text Domain: ravenpine
+Tags: one-column, custom-logo, custom-menu, featured-images, full-site-editing, block-patterns
+*/
+
+/* Intentionally minimal. Main styles live in assets/css/theme.css. */

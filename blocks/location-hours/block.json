@@ -1,0 +1,24 @@
+{
+  "$schema": "https://schemas.wp.org/trunk/block.json",
+  "apiVersion": 3,
+  "name": "ravenpine/location-hours",
+  "title": "Location & Hours",
+  "category": "ravenpine",
+  "icon": "location-alt",
+  "description": "Displays address, phone, business hours, and Google map.",
+  "keywords": ["hours", "location", "map"],
+  "supports": {
+    "align": ["wide", "full"],
+    "html": false,
+    "anchor": true,
+    "color": {
+      "background": true
+    },
+    "background": {
+      "backgroundImage": true,
+      "backgroundSize": true
+    }
+  },
+  "textdomain": "ravenpine",
+  "render": "file:./render.php"
+}

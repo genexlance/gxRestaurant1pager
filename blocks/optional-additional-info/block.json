@@ -1,0 +1,22 @@
+{
+  "$schema": "https://schemas.wp.org/trunk/block.json",
+  "apiVersion": 3,
+  "name": "ravenpine/optional-additional-info",
+  "title": "Optional Additional Info",
+  "category": "ravenpine",
+  "icon": "editor-paragraph",
+  "description": "Shows optional additional footer info from Restaurant Info settings.",
+  "keywords": ["footer", "info", "additional"],
+  "supports": {
+    "html": false,
+    "color": {
+      "background": true
+    },
+    "background": {
+      "backgroundImage": true,
+      "backgroundSize": true
+    }
+  },
+  "textdomain": "ravenpine",
+  "render": "file:./render.php"
+}
